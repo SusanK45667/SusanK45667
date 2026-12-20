@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi there, I'm SusanK45667 🎨
 
-<!--
-**SusanK45667/SusanK45667** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Programmer. Code and coffee.
 
-Here are some ideas to get you started:
+**What do you work with?**
+Python, Go & Rust, TypeScript & React, PHP, C & Linux, Dart, C++.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do outside of code?**
+Loves photography. Will happily debate editor themes.
+
+**What are you interested in?**
+Mostly debugging, CLI design and CLI design.
+
+**What do you do?**
+I'm a programmer. Terminal dweller. Based in Alexandria Egypt.
+
+**What are you working on right now?**
+Around Alexandria Egypt; Exploring distributed systems; Building a self-hosted dashboard.
